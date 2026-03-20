@@ -1,0 +1,18 @@
+﻿X,Y,OBJECTID,ID,ADDRESS,FACILITY,CITY,NAME,SERVICES,COUNTY,POINT_X,POINT_Y
+2122189.70276457,740781.725562677,357,0,3000 New Bern Ave,Hospital,Raleigh,WakeMed Raleigh Campus,Emergency/Trauma,Wake,-78.58801556,35.784702
+2113050.77718806,756793.850761592,358,0,3400 Wake Forest Rd,Hospital,Raleigh,Duke Health Raleigh Hospital,Emergency,Wake,-78.61862136,35.828792
+2088118.10055685,752639.522693723,359,0,4420 Lake Boone Tr,Hospital,Raleigh,Rex Healthcare,Emergency,Wake,-78.70277354,35.817613
+2064835.82674316,724334.044523358,360,0,1900 Kildaire Farm Rd,Hospital,Cary,WakeMed Cary Hospital,Emergency,Wake,-78.78151557,35.740016
+2119050.59952965,786097.129892886,361,0,10000 Falls of Neuse Rd,Hospital,Raleigh,WakeMed North Healthplex,Emergency,Wake,-78.59798074,35.909229
+2064119.2458785,789010.869159594,362,0,8001 T W Alexander Dr,Other,Raleigh,WakeMed Brier Creek Healthplex,Emergency,Wake,-78.78345488,35.917703
+2039282.62198336,723891.034474939,363,0,120 Healthplex Way,Other,Apex,WakeMed Apex Healthplex,Emergency,Wake,-78.868,35.739
+2030574.24386325,832721.746896297,364,0,3643 N Roxboro Rd,Hospital,Durham,Durham Regional Hospital,Emergency,Durham,-78.89659,36.03793
+2019133.9858046,821787.639238119,365,0,2301 Erwin Rd,Hospital,Durham,Duke University Hospital,Emergency/Trauma,Durham,-78.935308,36.00792
+2198441.5607556,642811.400479436,366,0,509 N Brightleaf Blvd,Hospital,Smithfield,Johnston Memorial Smithfield,Emergency,Johnston,-78.333144,35.514403
+1985454.69386923,784069.913506985,367,0,101 Manning DR,Hospital,Chapel Hill,N C Memorial Hospital,Emergency/Trauma,Orange,-79.0491146,35.904312
+2147603.81094825,684680.842054427,368,0,2138 NC Hwy 42 W,Other,Clayton,Johnston Memorial Clayton,Emergency,Johnston,-78.50327514,35.630255
+2056798.39595167,609510.666496426,641,0,215 Brightwater Dr,Hospital,Lillington,Central Harnett Hospital,Emergency,Harnett,-78.809343,35.424589
+2109243.03113653,566674.13935253,642,0,800 Tilghman Dr,Hospital,Dunn,Betsy Johnson Regional Hosp,Emergency,Harnett,-78.6347374,35.30683
+2119632.2212902,937875.066418231,643,0,1010 College St,Hospital,Oxford,Granville Medical Center,Emergency,Granville,-78.5934078,36.326279
+2018464.81921197,822262.707654566,644,0,508 Fulton St,Hospital,Durham,Durham VA Medical Center,Emergency,Durham,-78.938,36.009
+2119845.5327784,709588.962141633,645,0,400 US 70 Hwy E,Other,Garner,WakeMed Garner Healthplex,Emergency,Wake,-78.596347,35.699031
